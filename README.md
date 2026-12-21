@@ -1,1 +1,2 @@
-# mini-project-sales-data-exel
+# mini-project-sales-data-excel
+data cleaning 
